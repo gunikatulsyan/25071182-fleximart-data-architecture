@@ -1,0 +1,7 @@
+CUSTOMERS DATA QUALITY REPORT
+Customers processed: 26
+Customers loaded: 20
+Products processed: 20
+Products loaded: 20
+Sales processed: 41
+Sales loaded: 35par
